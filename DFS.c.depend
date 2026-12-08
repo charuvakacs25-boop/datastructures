@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1796096252 source:c:\users\bmscecse-l4\desktop\1wacs059\dfs\dfs.c\main.c
+	<stdio.h>
+
+1796097070 source:c:\users\bmscecse-l4\desktop\1wacs059\dfs\dfs.c\bin\untitled2.c
+	<stdio.h>
+
+1796097236 source:c:\users\bmscecse-l4\desktop\1wacs059\dfs\dfs.c\untitled3.c
+	<stdio.h>
+	<stdlib.h>
+
